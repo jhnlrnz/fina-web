@@ -1,0 +1,114 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: black;
+  color: white;
+}
+
+
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 50px;
+  align-items: center;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: white;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: violet;
+}
+
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  height: 80vh;
+  padding: 20px;
+}
+
+
+.image-container img {
+  width: 350px;
+  height: 350px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 0 30px rgba(255, 0, 255, 0.4);
+}
+
+
+.content {
+  max-width: 500px;
+}
+
+.content h1 {
+  font-size: 45px;
+}
+
+.content span {
+  color: violet;
+}
+
+.subtitle {
+  margin: 10px 0 20px;
+  letter-spacing: 2px;
+}
+
+
+.edu-box {
+  margin-bottom: 15px;
+  padding: 10px;
+  border-left: 3px solid violet;
+}
+
+.edu-box h3 {
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+
+
+button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  border: none;
+  background: pink;
+  cursor: pointer;
+  border-radius: 20px;
+  font-weight: bold;
+}
+
+button:hover {
+  background: violet;
+  color: white;
+}
+.btn {
+    display: inline-block;
+    padding: 10px 25px;
+    background: pink;
+    border-radius: 25px;
+    color: black;
+    margin-top: 10px;
+    transition: 0.3s;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn {
+    box-shadow: 0 0 20px pink;
+}
